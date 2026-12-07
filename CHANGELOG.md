@@ -4,6 +4,21 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.4.1](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.0...v0.4.1) — 2026-12-07
+
+### 📦 Dependencies
+
+- Update lockfiles (serde_json 1.0.157 security fix) ([`7d9e0bd`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/7d9e0bd86eda8c97fd86aa92329c8bda9c9da87d))
+- Nightly cargo update 2026-12-05 ([`dc8ec7f`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/dc8ec7fe9a5e0cb0f9152e5ea722fa889b21087a))
+- Nightly cargo update 2026-12-02 ([`c58a394`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/c58a39416efbf6c5bd085801c1d88a162f4dc0e1))
+- Nightly cargo update 2026-11-27 ([`449db48`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/449db48974fff4c8b89693df0a02b2dd6a4afe76))
+- Nightly cargo update 2026-11-26 ([`ad874be`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/ad874be5833e702b65a343845ce376f9d73a96b7))
+
+### 🔄 CI and release
+
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`0f4367f`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/0f4367f61ba6b11d8f0d7f6009e4ff08a96a86f5))
+- Mirror the default branch and tags to Codeberg ([`d8035cd`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/d8035cdf8fc2da8eb40fa1ffcecc60faab3c6228))
+
 ## [0.4.0](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.3.1...v0.4.0) — 2026-11-26
 
 ### ⚠️ Breaking changes
