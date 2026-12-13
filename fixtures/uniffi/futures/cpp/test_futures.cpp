@@ -135,9 +135,11 @@ int main() {
     try_delay_using_trait(parser, "1").get();
     CHECK_THROWS(try_delay_using_trait(parser, "one").get(), ParserError_NotAnInt);
     // Rust cancels the call: the C++ promise sees it and never completes the delay.
+    // Rust aborts after ~1 ms from another thread; the delay is long enough that a slow
+    // runner scheduling that thread late still cancels first, and we wait it out.
     int before = parser->completed_delays;
-    cancel_delay_using_trait(parser, 10).get();
-    std::this_thread::sleep_for(100ms);
+    cancel_delay_using_trait(parser, 300).get();
+    std::this_thread::sleep_for(500ms);
     CHECK_EQ(parser->completed_delays.load(), before);
 
     // Objects as arguments, Tokio, errors.
