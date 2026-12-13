@@ -4,6 +4,19 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.4.2](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.1...v0.4.2) — 2026-12-13
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-12 ([`65ac41e`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/65ac41e00fd163cda150bf07fe699819a9f10539))
+- Nightly cargo update 2026-12-11 ([`933167a`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/933167ac6adb02f386ce8b807e815a1ef7681098))
+- Nightly cargo update 2026-12-10 ([`fdd671e`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/fdd671e60f7f6b05ddcf4b805ca618a7a1fb283f))
+- Nightly cargo update 2026-12-09 ([`b8013be`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/b8013bed40680f2678b00986ebf896919eb33361))
+
+### 🔧 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`f9936ab`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/f9936abd8b5025dae811cc77c833d87f475b7d57))
+
 ## [0.4.1](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.0...v0.4.1) — 2026-12-07
 
 ### 📦 Dependencies
