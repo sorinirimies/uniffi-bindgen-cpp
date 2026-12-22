@@ -4,6 +4,61 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.4.2](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.1...v0.4.2) — 2026-12-13
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-12 ([`65ac41e`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/65ac41e00fd163cda150bf07fe699819a9f10539))
+- Nightly cargo update 2026-12-11 ([`933167a`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/933167ac6adb02f386ce8b807e815a1ef7681098))
+- Nightly cargo update 2026-12-10 ([`fdd671e`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/fdd671e60f7f6b05ddcf4b805ca618a7a1fb283f))
+- Nightly cargo update 2026-12-09 ([`b8013be`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/b8013bed40680f2678b00986ebf896919eb33361))
+
+### 🔧 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`f9936ab`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/f9936abd8b5025dae811cc77c833d87f475b7d57))
+
+## [0.4.1](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.0...v0.4.1) — 2026-12-07
+
+### 📦 Dependencies
+
+- Update lockfiles (serde_json 1.0.157 security fix) ([`7d9e0bd`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/7d9e0bd86eda8c97fd86aa92329c8bda9c9da87d))
+- Nightly cargo update 2026-12-05 ([`dc8ec7f`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/dc8ec7fe9a5e0cb0f9152e5ea722fa889b21087a))
+- Nightly cargo update 2026-12-02 ([`c58a394`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/c58a39416efbf6c5bd085801c1d88a162f4dc0e1))
+- Nightly cargo update 2026-11-27 ([`449db48`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/449db48974fff4c8b89693df0a02b2dd6a4afe76))
+- Nightly cargo update 2026-11-26 ([`ad874be`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/ad874be5833e702b65a343845ce376f9d73a96b7))
+
+### 🔄 CI and release
+
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`0f4367f`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/0f4367f61ba6b11d8f0d7f6009e4ff08a96a86f5))
+- Mirror the default branch and tags to Codeberg ([`d8035cd`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/d8035cdf8fc2da8eb40fa1ffcecc60faab3c6228))
+
+## [0.4.0](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.3.1...v0.4.0) — 2026-11-26
+
+### ⚠️ Breaking changes
+
+- Support UniFFI 0.33 ([`fb58cd8`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/fb58cd8a9d5c39a88321718672570c7aea9c8e8b))
+
+### ✨ Features
+
+- Support UniFFI 0.33 ([`fb58cd8`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/fb58cd8a9d5c39a88321718672570c7aea9c8e8b))
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-11-24 ([`311f125`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/311f125f56e53c9769d9faf69d327b56bccf9940))
+- Nightly cargo update 2026-11-17 ([`39b7d3e`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/39b7d3eca91ee2a9564ac3d0f8c49241a6a0e6cc))
+- Nightly cargo update 2026-11-14 ([`1668099`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/16680992ba12acb429c3b3f7ce587a272161916e))
+- Nightly cargo update 2026-11-13 ([`155e330`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/155e33092ae6d10b2d648e9e70f1be44384ed19e))
+- Nightly cargo update 2026-11-09 ([`31fb3c9`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/31fb3c9abcf3f401605fb7ab9eb37498486c7cca))
+
+### 🔄 CI and release
+
+- Move the nightly failure notice into scripts/ci/notify_failure.nu ([`bb036d6`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/bb036d665d546cedd9af660362c76e90fa8a39d9))
+- Open an issue when the nightly fails; fix header comment ([`8c1a4c3`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/8c1a4c3a586433ef658ebb431594474cfe57f029))
+
+### 💄 Style
+
+- Collapse nested if ([`5b8df7a`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/5b8df7af3cdc70771f9c6d90115c36b60363582c))
+
 ## [0.3.1](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.3.0...v0.3.1) — 2026-11-08
 
 ### 🐛 Bug fixes
