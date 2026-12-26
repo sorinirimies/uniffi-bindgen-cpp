@@ -4,6 +4,24 @@ All notable changes to this project are documented here. It is generated from
 [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org) — do not edit it by hand.
 
+## [0.4.3](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.2...v0.4.3) — 2026-12-26
+
+### 🧪 Tests
+
+- Make the futures cancel check robust on slow runners ([`7932927`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/7932927f8b581f9f198ed9235e9f23db01f2196d))
+
+### 📦 Dependencies
+
+- Nightly cargo update 2026-12-26 ([`b51bc87`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/b51bc870eebaa907ef0c58501fd5d9fafd174b01))
+- Nightly cargo update 2026-12-25 ([`e9a1bf2`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/e9a1bf2113525756bb24caac5529c84d4be6b6ad))
+- Nightly cargo update 2026-12-24 ([`e9a141e`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/e9a141e370d3f6a25e1e4ccfa719e1eb4b2ba4e4))
+- Nightly cargo update 2026-12-23 ([`98207e1`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/98207e1c1be871613c6bcf5a8a2ccad3bcb40202))
+- Nightly cargo update 2026-12-22 ([`bf2f622`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/bf2f6220b8e4b18cb7da8529ac29fdb4e8258980))
+- Nightly cargo update 2026-12-20 ([`eec8cf8`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/eec8cf8b36e6e4cd5c1cfe28c006c6764e23af45))
+- Nightly cargo update 2026-12-19 ([`ca15c02`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/ca15c025b6e55efc568e4029e4797cfef22da4b9))
+- Nightly cargo update 2026-12-16 ([`bbc60e2`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/bbc60e25134f624ea2d687901abb7a3c4d9f1ca7))
+- Nightly cargo update 2026-12-14 ([`57bd832`](https://github.com/sorinirimies/uniffi-bindgen-cpp/commit/57bd832a2929b4083aa65a9a41f513500956405a))
+
 ## [0.4.2](https://github.com/sorinirimies/uniffi-bindgen-cpp/compare/v0.4.1...v0.4.2) — 2026-12-13
 
 ### 📦 Dependencies
